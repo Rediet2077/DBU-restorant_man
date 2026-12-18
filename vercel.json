@@ -1,0 +1,11 @@
+{
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/DBU-APII/dbu-api/:path*", "destination": "/api/server" },
+    { "source": "/dbu-api/:path*", "destination": "/api/server" },
+    { "source": "/api/:path((?!server$).*)", "destination": "/api/server" },
+    { "source": "/((?!assets/|test-images/|api/).*)", "destination": "/index.html" }
+  ]
+}

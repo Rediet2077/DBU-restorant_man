@@ -28,7 +28,7 @@ function Register() {
     }
 
     try {
-      const response = await fetch("http://localhost/dbu-api/register.php", {
+      const response = await fetch("/DBU-APII/dbu-api/register.php", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

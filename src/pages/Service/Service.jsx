@@ -11,7 +11,7 @@ import {
 import axios from "axios";
 
 // ===================== API CONFIG =====================
-const API_BASE = "http://localhost/DBU-APII/dbu-api";
+const API_BASE = "/DBU-APII/dbu-api";
 
 // --- CAFETERIA INFO ---
 const CAFETERIA_INFO = [

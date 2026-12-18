@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# test server data
+test-server/data.json
+
+.vercel
+.env*

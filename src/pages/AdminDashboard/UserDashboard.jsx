@@ -18,7 +18,7 @@ import {
 import { jsPDF } from "jspdf";
 
 // --- API CONFIG ---
-const API_BASE = "http://localhost/DBU-APII/dbu-api";
+const API_BASE = "/DBU-APII/dbu-api";
 
 // --- CHAPA CONFIGURATION ---
 const CHAPA_PUBLIC_KEY = "CHAPUBK_TEST-LdtvG5g3cwTcrH1dljE9LImH9Cg0mE1R";

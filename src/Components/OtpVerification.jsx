@@ -23,7 +23,7 @@ function OtpVerification() {
     setMessage("");
 
     try {
-      const response = await fetch("http://localhost:80/DBU-APII/dbu-api/verify_otp.php", {
+      const response = await fetch("/DBU-APII/dbu-api/verify_otp.php", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email, otp }),
@@ -63,7 +63,7 @@ function OtpVerification() {
 
   const handleResendOtp = async () => {
     try {
-      const response = await fetch("http://localhost/DBU-APII/dbu-api/resend_otp.php", {
+      const response = await fetch("/DBU-APII/dbu-api/resend_otp.php", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email }),

@@ -14,7 +14,7 @@ function Login() {
     if (!email || !password) return setError("Please fill in all fields!");
 
     try {
-      const response = await fetch("http://localhost:80/DBU-APII/dbu-api/login.php", {
+      const response = await fetch("/DBU-APII/dbu-api/login.php", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email, password }),

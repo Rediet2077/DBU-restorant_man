@@ -53,7 +53,7 @@ const DELIVERY_LOCATIONS = [
 ];
 
 // ===================== API CONFIG =====================
-const API_BASE = "http://localhost/DBU-APII/dbu-api";
+const API_BASE = "/DBU-APII/dbu-api";
 
 // ===================== ORDER SUCCESS MODAL =====================
 const OrderSuccessModal = ({ orderSuccess, onClose }) => {

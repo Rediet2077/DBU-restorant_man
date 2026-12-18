@@ -1,0 +1,7 @@
+node_modules
+dist
+test-server/data.json
+index.zip
+DBULAUNCHMANAGEMENT
+.git
+.env*

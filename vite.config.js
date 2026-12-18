@@ -10,6 +10,11 @@ export default defineConfig({
       clientPort: 4000,
     },
     proxy: {
+      // Test server (npm run test-server) on port 80
+      '/DBU-APII': {
+        target: 'http://localhost:80',
+        changeOrigin: false,
+      },
       '/api': {
         target: 'http://localhost:5000', // Adjust this if your API runs on a different port
         changeOrigin: true,
